@@ -24,3 +24,7 @@ This project is inspired by [calendar2jobcan](https://github.com/m13/calendar2jo
 ## Feature Requests
 
 If you want a feature added, feel free to request it via [raycast/extensions/issues](https://github.com/raycast/extensions/issues) on github. Be sure to use the "🧩 💎 Extension Feature Request" template.
+
+## Disclaimer
+
+This extension is not endorsed by, affiliated with, or supported by Jobcan. It is released under the MIT License.
