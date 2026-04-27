@@ -15,14 +15,6 @@ import { useMemo, useState } from "react";
 import { fetchAttendanceMonth, getModifyUrl, submitAttendanceDay, submitAttendanceDays } from "./jobcan";
 import type { AttendanceDay, AttendanceStatus } from "./types";
 
-type Preferences = {
-  username: string;
-  password: string;
-  defaultStartTime: string;
-  defaultEndTime: string;
-  defaultNotice?: string;
-};
-
 const FALLBACK_NOTICE = "手続き";
 
 type DisplayStatus = AttendanceStatus | "dayOff" | "weekend" | "nationalHoliday" | "refresh" | "trip" | "newYearLeave";
